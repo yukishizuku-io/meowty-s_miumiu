@@ -2,8 +2,6 @@
 
 *Entropy, but make it adorable.*
 
-**[▶ Live demo](https://kiyoshimizushizuku.github.io/meowty-s_miumiu/miumiu.html)**
-
 A cat rendered entirely in ASCII, assembling itself from noise on load. One HTML file, zero dependencies, no build step. Somewhere, a bundler is weeping.
 
 ## The premise
