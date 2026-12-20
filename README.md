@@ -1,39 +1,53 @@
+<div align="center">
+
 # 🐱 Meowty's Miumiu
+`ASCII` · `60 FPS` · `ZERO BUILD`
 
 *Entropy, but make it adorable.*
 
-A cat rendered entirely in ASCII, assembling itself from noise on load. One HTML file, zero dependencies, no build step. Somewhere, a bundler is weeping.
+<img width="736" height="482" alt="cutieeeswittieee" src="https://github.com/user-attachments/assets/c74bca10-d4ff-47a1-b2d7-4feca84601d1" />
 
-## The premise
 
-Pixels are a solved problem. Characters are a choice. Every glyph on screen begins as a digit, degrades into random symbols, then resolves into the character the image actually demands, in the image's own colour. Order, extracted from chaos, at 60 frames per second.
+</div>
 
-It is also a cat making a heart with its paws. Intellectual rigor and sentimentality are not mutually exclusive.
+> **Signal over noise:** Every glyph starts as a digit, degrades through symbols, and locks into the exact character and color the frame demands—all inside one HTML file[cite: 3].
 
-## Features
+## Overview
+A cat rendered entirely in ASCII on a 2D canvas, assembling itself on load with no bundler, no dependencies, and no patience for framework bloat[cite: 3].
 
-- **Cipher build:** a three-stage decrypt per character: digit, noise, resolution.
-- **Pulsing heart:** the centre prints a message and a tiny cat face. Restraint was considered and rejected.
-- **Press-and-hold dent:** the picture deforms like paper under a finger, then springs back. Physics, applied to something that did not need physics.
-- **Zoom and pan:** wheel, pinch, double-click, or buttons.
-- **Inspect mode:** hover any character to read its ASCII code. Transparency for the curious.
-- **Replay:** because watching it once is for amateurs.
+| Layer | Role |
+| :--- | :--- |
+| **Cipher build** | 3-stage decrypt: digit → noise → resolution |
+| **Heart core** | Pulsing center message with a tiny cat face |
+| **Dent physics** | Press-and-hold paper-like deformation + spring back |
+| **Inspect mode** | Hover any glyph to read its ASCII code |
+| **Camera & loop** | Wheel/pinch/double-click zoom, pan, and `Replay`[cite: 3] |
 
-## Controls
+<details>
+<summary><b>Controls & Build Notes</b></summary>
 
-| Action | Input |
-|---|---|
-| Zoom | Wheel / pinch / `+` `−` |
-| Pan | Drag while zoomed in |
-| Quick zoom | Double-click |
-| Dent | Press and hold |
-| Inspect | Hover |
-| Restart | `Replay` |
+- **Zoom:** Wheel, pinch, or `+` / `-`
+- **Pan:** Drag while zoomed in
+- **Quick zoom:** Double-click
+- **Dent:** Press and hold
+- **Inspect:** Hover
+- **Restart:** `Replay`
+- **Stack:** Vanilla HTML, CSS, JavaScript, Canvas 2D, Pointer Events[cite: 3]
 
-## Stack
+</details>
 
-Vanilla HTML, CSS and JavaScript. Canvas 2D. Pointer Events. Nothing else, deliberately.
+<details>
+<summary><b>What I Learned</b></summary>
 
-## License
+- Keeping everything in one file forces cleaner math instead of hiding behind build configs.
+- Tactile feedback (dent + hover inspect) makes a visual experiment feel alive.
 
-MIT. Take it, learn from it, do better.
+</details>
+
+---
+
+<sub>
+
+`MIT License` — Take it, learn from it, do better · **Meowty's Miumiu**[cite: 3]
+
+</sub>
