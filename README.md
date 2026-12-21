@@ -10,10 +10,10 @@
 
 </div>
 
-> **Signal over noise:** Every glyph starts as a digit, degrades through symbols, and locks into the exact character and color the frame demands—all inside one HTML file[cite: 3].
+> **Signal over noise:** Every glyph starts as a digit, degrades through symbols, and locks into the exact character and color the frame demands—all inside one HTML file.
 
 ## Overview
-A cat rendered entirely in ASCII on a 2D canvas, assembling itself on load with no bundler, no dependencies, and no patience for framework bloat[cite: 3].
+A cat rendered entirely in ASCII on a 2D canvas, assembling itself on load with no bundler, no dependencies, and no patience for framework bloat.
 
 | Layer | Role |
 | :--- | :--- |
@@ -21,7 +21,7 @@ A cat rendered entirely in ASCII on a 2D canvas, assembling itself on load with 
 | **Heart core** | Pulsing center message with a tiny cat face |
 | **Dent physics** | Press-and-hold paper-like deformation + spring back |
 | **Inspect mode** | Hover any glyph to read its ASCII code |
-| **Camera & loop** | Wheel/pinch/double-click zoom, pan, and `Replay`[cite: 3] |
+| **Camera & loop** | Wheel/pinch/double-click zoom, pan |
 
 <details>
 <summary><b>Controls & Build Notes</b></summary>
@@ -32,7 +32,7 @@ A cat rendered entirely in ASCII on a 2D canvas, assembling itself on load with 
 - **Dent:** Press and hold
 - **Inspect:** Hover
 - **Restart:** `Replay`
-- **Stack:** Vanilla HTML, CSS, JavaScript, Canvas 2D, Pointer Events[cite: 3]
+- **Stack:** Vanilla HTML, CSS, JavaScript, Canvas 2D, Pointer Events.
 
 </details>
 
@@ -48,6 +48,6 @@ A cat rendered entirely in ASCII on a 2D canvas, assembling itself on load with 
 
 <sub>
 
-`MIT License` — Take it, learn from it, do better · **Meowty's Miumiu**[cite: 3]
+`MIT License` — Take it, learn from it, do better · **Meowty's Miumiu**
 
 </sub>
